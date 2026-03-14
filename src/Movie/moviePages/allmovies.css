@@ -1,0 +1,91 @@
+.moviesPage{
+    margin-top: 10rem;
+    
+  width: 100%;
+  padding: 2%;
+    display: flex;
+    flex-direction:row;
+ flex-wrap: wrap; /* ensures children wrap */
+  align-items: center;
+  box-sizing: border-box;
+    color: white;
+   gap:1rem
+}
+
+.movie{
+    
+     width: 300px;
+     height: 450px;
+    padding: 5px;
+    border-style: solid;
+    border-width: 2px;
+    border-color:orange;
+    border-radius: 2%;
+    transition: all ease-in 0.3s;
+    margin-bottom: 4rem;
+    margin-top: 2rem;
+}
+
+
+.Cover{
+    width: 300px;
+    height: 400px;
+}
+.title{
+   
+    font-size: 1rem;
+}
+
+
+
+@media screen and (max-width:725px){
+.moviesPage{
+    margin-top: 12rem;
+   padding: 2%;
+    display: flex;
+    flex-direction:row;
+ flex-wrap: wrap; /* ensures children wrap */
+  align-items: center;
+
+  box-sizing: border-box;
+    color: white;
+    box-sizing: border-box;
+}
+.Cover{
+   width: 140px;
+   height: 190px;
+}
+
+.movie{
+    margin-top: 1rem;
+    width: 140px;
+    height:190px ;
+    padding: 5px;
+    border-style: solid;
+    border-width: 2px;
+    border-color:orange;
+    border-radius: 2%;
+    transition: all ease-in 0.3s;
+}
+
+
+
+}
+
+.Link{
+   
+    color: orange;
+    text-decoration: none;
+}
+
+
+
+
+
+
+.movie:hover{
+     image-rendering: crisp-edges;
+      transform: scale(1.1); /* Slightly enlarge */
+      box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2); /* Add shadow */
+}
+

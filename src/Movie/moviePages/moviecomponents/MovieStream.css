@@ -1,0 +1,44 @@
+
+.StreamPage{
+   color: orange;
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+}
+
+.react-player{
+    margin-top: 40%;
+}
+
+.video{
+    height: 22rem;
+    width: 40rem;
+    background-color: rgb(143, 10, 10);
+    padding: 3px;
+    border-style: solid;
+    border-color: blue;
+    border-radius: 2%;
+}
+
+.titlefont{
+    font-size: 2rem;
+}
+
+
+@media screen and (max-width:600px) {
+
+.react-player{
+    margin-top: 70%;
+}
+
+    .video{
+  height: 12rem;
+    width: 20rem;
+    }
+
+    .title{
+
+        padding: 2px;
+    font-size: 1rem;
+}
+}

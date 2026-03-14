@@ -1,0 +1,75 @@
+.Menu-Links a{
+    color: orange;
+    text-decoration: none;
+}
+
+.Menu-Links{
+   width: 50px;
+  
+}
+
+.Menu-Links a:hover,
+.Menu-Links a:active,
+.Menu-Links a.active{
+    background-color: yellow;
+    color:orangered;
+     box-shadow: 0 0 5px 3px orange;
+}
+
+
+
+.dropdown{
+  margin-top: 20rem;
+ display: flex;
+   flex-direction: column;
+  width: fit-content;
+  align-items: center;
+   padding-top: 10%;
+  padding-bottom: 10%;
+   padding-right: 2rem;
+    background-color:rgb(18, 18, 150);
+    border-style: solid;
+    border-color: red;
+    border-radius: 3%;
+    font-size: 1.4rem;
+   
+}
+
+button{
+  border: none;
+  border-radius: 2%;
+  background-color: orange;
+  color: blue;
+}
+
+.dropdown{
+ opacity: 1;
+  visibility: visible;
+  transform: translateY(0); /* Moves into place */
+  transition: opacity 0.3s ease, visibility 0s 0s, transform 0.3s ease;
+
+}
+
+.genrebutton{
+  border-radius: 8%;
+  height: 1.8rem;
+}
+
+@media screen and (max-width:600px) {
+  .dropdown{
+ margin-top: 15rem;
+  }
+}
+
+.defaultdropdown{
+    opacity: 0;
+}
+
+.dropdownhidden{
+
+     opacity: 0;
+  visibility: hidden;
+  transform: translateY(-20px); 
+  /* Starts above */
+  transition: opacity 0.3s ease, visibility 0s 0.3s, transform 0.3s ease;
+}

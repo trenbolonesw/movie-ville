@@ -1,0 +1,86 @@
+.Main{
+    
+    margin-top: 4rem;
+    padding: 5%;
+    color: white;
+    
+}
+
+
+
+.movieCover{
+  margin: auto;
+ width: 300px;
+ height: 405px;
+}
+.movieDescription{
+    margin: auto;
+    width: 60%;
+    font-size: small;
+    letter-spacing: 1px;
+    color: black;
+    background-color: orange;
+    padding: 2%;
+border-style: solid;
+
+}
+.movieAbout {
+  display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    
+}
+
+.watch-link{
+    margin: auto;
+    width: 50%;
+    padding: 1rem;
+    color: darkorange;
+    text-decoration: none;
+    font-size: 2rem;
+}
+
+.watch-link:hover{
+  background-color: white;
+  border-radius: 1rem;
+}
+
+.Link{
+    text-decoration: none;
+}
+
+
+@media screen and (max-width:600px) {
+    .Main{
+        padding: 2px;
+        margin-top: 10rem;
+    }
+ .Link{
+   font-size: 1.8rem;
+ }
+   
+.extra-details{
+    font-size: large;
+}
+
+    .movieAbout{
+        font-size: 8px;
+       height: 50%;
+       width: 80%;
+    }
+   .movieDescription{
+    margin: auto;
+    width: 15rem;
+    font-size: small;
+    letter-spacing: 1px;
+    color: black;
+    background-color: orange;
+    padding: 2%;
+border-style: solid;
+
+}
+    .movieCover{
+ width: 250px;
+ height: 305px;
+}
+}
